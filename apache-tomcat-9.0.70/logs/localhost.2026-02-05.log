@@ -1,0 +1,216 @@
+05-Feb-2026 20:57:26.970 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+05-Feb-2026 20:57:26.972 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+05-Feb-2026 20:57:26.987 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@743a9292')
+05-Feb-2026 21:13:21.373 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+05-Feb-2026 21:13:21.373 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+05-Feb-2026 21:13:41.726 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+05-Feb-2026 21:13:41.727 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+05-Feb-2026 21:13:41.729 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@3095e9c6')
+05-Feb-2026 21:18:27.142 SEVERE [http-nio-8080-exec-6] org.apache.catalina.core.ApplicationDispatcher.invoke Servlet.service() for servlet [jsp] threw exception
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [14] in the generated java file: [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\work\Catalina\localhost\fooddelivery_modern\org\apache\jsp\WEB_002dINF\views\home_jsp.java]
+Only a type can be imported. com.tap.fooddelivery.util.ImageRotationUtil resolves to a package
+
+An error occurred at line: [6] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+3: <%@ page import="com.tap.fooddelivery.util.ImageRotationUtil" %>
+4: <%
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+
+
+An error occurred at line: [7] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+4: <%
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+10:     request.setAttribute("featuredDish", featuredDish);
+
+
+An error occurred at line: [8] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+10:     request.setAttribute("featuredDish", featuredDish);
+11:     request.setAttribute("daysLeft", daysLeft);
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:213)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:520)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:398)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:368)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:352)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:605)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:399)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:779)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:711)
+		at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:459)
+		at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:385)
+		at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:313)
+		at com.tap.fooddelivery.controller.HomeServlet.doGet(HomeServlet.java:35)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:670)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:779)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:177)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:541)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:687)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:360)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:891)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1784)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+05-Feb-2026 21:18:27.142 SEVERE [http-nio-8080-exec-6] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [com.tap.fooddelivery.controller.HomeServlet] in context with path [/fooddelivery_modern] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [14] in the generated java file: [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\work\Catalina\localhost\fooddelivery_modern\org\apache\jsp\WEB_002dINF\views\home_jsp.java]
+Only a type can be imported. com.tap.fooddelivery.util.ImageRotationUtil resolves to a package
+
+An error occurred at line: [6] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+3: <%@ page import="com.tap.fooddelivery.util.ImageRotationUtil" %>
+4: <%
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+
+
+An error occurred at line: [7] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+4: <%
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+10:     request.setAttribute("featuredDish", featuredDish);
+
+
+An error occurred at line: [8] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+10:     request.setAttribute("featuredDish", featuredDish);
+11:     request.setAttribute("daysLeft", daysLeft);
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [14] in the generated java file: [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\work\Catalina\localhost\fooddelivery_modern\org\apache\jsp\WEB_002dINF\views\home_jsp.java]
+Only a type can be imported. com.tap.fooddelivery.util.ImageRotationUtil resolves to a package
+
+An error occurred at line: [6] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+3: <%@ page import="com.tap.fooddelivery.util.ImageRotationUtil" %>
+4: <%
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+
+
+An error occurred at line: [7] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+4: <%
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+10:     request.setAttribute("featuredDish", featuredDish);
+
+
+An error occurred at line: [8] in the jsp file: [/WEB-INF/views/header.jsp]
+ImageRotationUtil cannot be resolved
+5:     // Set dynamic featured image for the week
+6:     String featuredImage = ImageRotationUtil.getFeaturedImage();
+7:     String featuredDish = ImageRotationUtil.getFeaturedDishName();
+8:     int daysLeft = ImageRotationUtil.getDaysUntilNextRotation();
+9:     request.setAttribute("featuredImage", featuredImage);
+10:     request.setAttribute("featuredDish", featuredDish);
+11:     request.setAttribute("daysLeft", daysLeft);
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:213)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:520)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:398)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:368)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:352)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:605)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:399)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:379)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:327)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:779)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:711)
+		at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:459)
+		at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:385)
+		at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:313)
+		at com.tap.fooddelivery.controller.HomeServlet.doGet(HomeServlet.java:35)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:670)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:779)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:177)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:541)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:135)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:687)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:360)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:891)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1784)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1474)

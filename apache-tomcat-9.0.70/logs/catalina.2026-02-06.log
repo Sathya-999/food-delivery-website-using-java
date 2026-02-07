@@ -1,0 +1,959 @@
+06-Feb-2026 00:05:36.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 00:05:36.345 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 00:05:36.345 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 00:05:36.346 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 00:05:36.346 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 00:05:36.346 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 00:05:36.347 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 00:05:36.347 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 00:05:36.347 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 00:05:36.348 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 00:05:36.348 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 00:05:36.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 00:05:36.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 00:05:36.371 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 00:05:36.372 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 00:05:36.372 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 00:05:36.373 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 00:05:36.373 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 00:05:36.373 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 00:05:36.373 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 00:05:36.374 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 00:05:36.374 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 00:05:36.374 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 00:05:36.374 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 00:05:36.387 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 00:05:36.387 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 00:05:36.387 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 00:05:36.412 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 00:05:36.811 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 00:05:36.851 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [840] milliseconds
+06-Feb-2026 00:05:36.916 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 00:05:36.916 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 00:05:36.950 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 00:05:42.861 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 00:05:43.010 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [6,059] ms
+06-Feb-2026 00:05:43.011 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 00:05:43.051 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [40] ms
+06-Feb-2026 00:05:43.051 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 00:05:43.664 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [613] ms
+06-Feb-2026 00:05:43.665 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 00:05:43.716 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [51] ms
+06-Feb-2026 00:05:43.717 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 00:05:43.758 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [41] ms
+06-Feb-2026 00:05:43.760 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 00:05:43.791 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [32] ms
+06-Feb-2026 00:05:43.798 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 00:05:43.851 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [6997] milliseconds
+06-Feb-2026 08:50:31.521 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 08:50:31.524 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 08:50:31.524 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 08:50:31.525 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 08:50:31.525 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 08:50:31.525 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 08:50:31.526 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 08:50:31.526 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 08:50:31.527 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 08:50:31.527 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:50:31.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:50:31.535 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 08:50:31.536 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 08:50:31.536 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 08:50:31.537 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 08:50:31.537 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 08:50:31.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 08:50:31.538 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 08:50:31.539 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 08:50:31.539 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 08:50:31.539 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 08:50:31.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:50:31.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:50:31.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 08:50:31.871 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 08:50:31.873 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 08:50:31.873 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 08:50:31.917 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 08:50:32.474 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 08:50:32.503 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1207] milliseconds
+06-Feb-2026 08:50:32.564 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 08:50:32.564 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 08:50:32.613 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 08:54:20.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 08:54:20.978 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 08:54:20.979 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 08:54:20.979 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 08:54:20.979 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 08:54:20.981 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 08:54:20.981 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 08:54:20.982 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 08:54:20.982 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 08:54:20.983 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:54:20.983 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:54:21.001 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 08:54:21.001 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 08:54:21.002 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 08:54:21.002 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 08:54:21.003 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 08:54:21.003 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 08:54:21.004 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 08:54:21.004 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 08:54:21.004 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 08:54:21.004 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 08:54:21.005 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:54:21.005 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 08:54:21.006 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 08:54:21.024 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 08:54:21.024 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 08:54:21.024 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 08:54:21.053 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 08:54:21.566 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 08:54:21.608 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [884] milliseconds
+06-Feb-2026 08:54:21.675 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 08:54:21.675 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 08:54:21.705 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 08:54:37.616 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 08:54:37.964 WARNING [main] org.apache.catalina.util.SessionIdGeneratorBase.createSecureRandom Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [106] milliseconds.
+06-Feb-2026 08:54:38.175 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [16,468] ms
+06-Feb-2026 08:54:38.187 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 08:54:38.399 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [212] ms
+06-Feb-2026 08:54:38.403 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 08:54:44.321 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [5,918] ms
+06-Feb-2026 08:54:44.335 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 08:54:44.901 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [566] ms
+06-Feb-2026 08:54:44.903 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 08:54:45.251 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [348] ms
+06-Feb-2026 08:54:45.257 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 08:54:45.355 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [98] ms
+06-Feb-2026 08:54:45.370 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 08:54:45.543 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [23932] milliseconds
+06-Feb-2026 10:31:20.002 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 10:31:20.007 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 10:31:20.008 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 10:31:20.009 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 10:31:20.009 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 10:31:20.009 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 10:31:20.010 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 10:31:20.010 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 10:31:20.010 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 10:31:20.011 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:31:20.012 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:31:20.039 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 10:31:20.039 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 10:31:20.040 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 10:31:20.040 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 10:31:20.043 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 10:31:20.044 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 10:31:20.044 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 10:31:20.044 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 10:31:20.044 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 10:31:20.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 10:31:20.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:31:20.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:31:20.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 10:31:20.058 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 10:31:20.059 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 10:31:20.059 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 10:31:20.094 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 10:31:20.677 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:31:20.720 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1132] milliseconds
+06-Feb-2026 10:31:20.786 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 10:31:20.787 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 10:31:20.819 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 10:31:25.092 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 10:31:25.196 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [4,377] ms
+06-Feb-2026 10:31:25.200 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 10:31:25.240 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [41] ms
+06-Feb-2026 10:31:25.242 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 10:31:26.520 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [1,278] ms
+06-Feb-2026 10:31:26.526 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 10:31:26.637 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [111] ms
+06-Feb-2026 10:31:26.638 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 10:31:26.765 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [127] ms
+06-Feb-2026 10:31:26.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 10:31:26.825 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [56] ms
+06-Feb-2026 10:31:26.832 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:31:26.908 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [6183] milliseconds
+06-Feb-2026 10:41:39.373 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+06-Feb-2026 10:41:39.474 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:41:39.882 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+06-Feb-2026 10:41:40.548 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [fooddelivery_modern] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+06-Feb-2026 10:41:40.577 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [fooddelivery_modern] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+06-Feb-2026 10:41:40.813 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:41:41.040 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:43:02.582 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 10:43:02.590 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 10:43:02.594 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 10:43:02.595 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 10:43:02.599 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 10:43:02.603 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 10:43:02.607 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 10:43:02.609 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 10:43:02.610 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 10:43:02.612 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:43:02.617 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:43:02.635 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 10:43:02.643 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 10:43:02.643 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 10:43:02.643 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 10:43:02.643 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 10:43:02.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 10:43:02.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 10:43:02.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 10:43:02.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 10:43:02.651 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 10:43:02.652 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:43:02.653 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 10:43:02.653 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 10:43:03.312 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 10:43:03.312 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 10:43:03.313 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 10:43:03.345 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 10:43:04.658 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:43:04.742 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2705] milliseconds
+06-Feb-2026 10:43:04.868 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 10:43:04.869 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 10:43:04.964 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 10:43:24.026 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 10:43:24.448 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [19,475] ms
+06-Feb-2026 10:43:24.454 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 10:43:24.650 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [196] ms
+06-Feb-2026 10:43:24.653 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 10:43:27.067 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [2,413] ms
+06-Feb-2026 10:43:27.069 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 10:43:27.177 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [108] ms
+06-Feb-2026 10:43:27.178 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 10:43:27.325 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [142] ms
+06-Feb-2026 10:43:27.340 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 10:43:27.471 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [130] ms
+06-Feb-2026 10:43:27.484 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 10:43:27.592 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [22844] milliseconds
+06-Feb-2026 11:34:27.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 11:34:27.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 11:34:27.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 11:34:27.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 11:34:27.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 11:34:27.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 11:34:27.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 11:34:27.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 11:34:27.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 11:34:27.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 11:34:27.201 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 11:34:27.225 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 11:34:27.225 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 11:34:27.225 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 11:34:27.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 11:34:27.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 11:34:27.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 11:34:27.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 11:34:27.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 11:34:27.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 11:34:27.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 11:34:27.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 11:34:27.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 11:34:27.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 11:34:27.242 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 11:34:27.242 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 11:34:27.242 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 11:34:27.276 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 11:34:27.696 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 11:34:27.727 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [825] milliseconds
+06-Feb-2026 11:34:27.788 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 11:34:27.789 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 11:34:27.817 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 11:34:35.658 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 11:34:35.972 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [8,151] ms
+06-Feb-2026 11:34:35.977 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 11:34:36.064 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [86] ms
+06-Feb-2026 11:34:36.068 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 11:34:38.161 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [2,093] ms
+06-Feb-2026 11:34:38.163 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 11:34:38.285 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [123] ms
+06-Feb-2026 11:34:38.291 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 11:34:38.403 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [113] ms
+06-Feb-2026 11:34:38.405 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 11:34:38.458 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [53] ms
+06-Feb-2026 11:34:38.469 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 11:34:38.547 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [10815] milliseconds
+06-Feb-2026 17:10:16.150 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 17:10:16.156 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 17:10:16.156 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 17:10:16.156 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 17:10:16.156 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 17:10:16.156 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 17:10:16.161 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 17:10:16.162 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 17:10:16.163 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 17:10:16.165 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 17:10:16.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 17:10:16.205 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 17:10:16.207 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 17:10:16.209 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 17:10:16.209 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 17:10:16.210 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 17:10:16.211 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 17:10:16.213 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 17:10:16.214 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 17:10:16.215 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 17:10:16.217 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 17:10:16.218 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 17:10:16.218 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 17:10:16.220 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 17:10:17.078 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 17:10:17.081 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 17:10:17.082 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 17:10:17.123 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 17:10:18.089 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 17:10:18.187 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [2545] milliseconds
+06-Feb-2026 17:10:18.309 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 17:10:18.310 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 17:10:18.393 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 17:10:35.532 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 17:10:35.730 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [17,333] ms
+06-Feb-2026 17:10:35.733 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 17:10:35.795 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [63] ms
+06-Feb-2026 17:10:35.798 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 17:10:37.609 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [1,810] ms
+06-Feb-2026 17:10:37.610 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 17:10:37.706 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [96] ms
+06-Feb-2026 17:10:37.706 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 17:10:37.791 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [84] ms
+06-Feb-2026 17:10:37.792 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 17:10:37.846 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [54] ms
+06-Feb-2026 17:10:37.855 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 17:10:37.927 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [19727] milliseconds
+06-Feb-2026 18:55:15.258 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Undeploying context [/fooddelivery_modern]
+06-Feb-2026 18:55:15.888 WARNING [Catalina-utility-2] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [fooddelivery_modern] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+06-Feb-2026 18:55:15.931 WARNING [Catalina-utility-2] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [fooddelivery_modern] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/java.lang.Object.wait0(Native Method)
+ java.base/java.lang.Object.wait(Object.java:389)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:123)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:201)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+ java.base/java.lang.Thread.run(Thread.java:1474)
+06-Feb-2026 18:55:16.503 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 18:55:19.815 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1432)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:1057)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:123)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:90)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+06-Feb-2026 18:55:30.844 SEVERE [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Error deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:729)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:698)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:696)
+		at org.apache.catalina.startup.HostConfig.deployWAR(HostConfig.java:1023)
+		at org.apache.catalina.startup.HostConfig$DeployWar.run(HostConfig.java:1910)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:75)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:125)
+		at org.apache.catalina.startup.HostConfig.deployWARs(HostConfig.java:824)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:474)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1666)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:314)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:123)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:1159)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1362)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1366)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1344)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+		at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:369)
+		at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:310)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1474)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/fooddelivery_modern]]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:440)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:198)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:726)
+		... 24 more
+	Caused by: java.lang.IllegalArgumentException: More than one fragment with the name [org_apache_jasper_el] was found. This is not legal with relative ordering. See section 8.2.2 2c of the Servlet specification for details. Consider using absolute ordering. Duplicate fragments found in [[file:/G:/JDS/FoodDelivery_Project/fooddelivery_modern/apache-tomcat-9.0.70/webapps/fooddelivery_modern/WEB-INF/lib/tomcat-embed-el-9.0.70.jar, file:/G:/JDS/FoodDelivery_Project/fooddelivery_modern/apache-tomcat-9.0.70/webapps/fooddelivery_modern/WEB-INF/lib/tomcat-jasper-el-9.0.70.jar]].
+		at org.apache.tomcat.util.descriptor.web.WebXml.orderWebFragments(WebXml.java:2275)
+		at org.apache.tomcat.util.descriptor.web.WebXml.orderWebFragments(WebXml.java:2231)
+		at org.apache.catalina.startup.ContextConfig.webConfig(ContextConfig.java:1295)
+		at org.apache.catalina.startup.ContextConfig.configureStart(ContextConfig.java:987)
+		at org.apache.catalina.startup.ContextConfig.lifecycleEvent(ContextConfig.java:304)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:123)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:5127)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:183)
+		... 25 more
+06-Feb-2026 18:55:30.873 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [14,352] ms
+06-Feb-2026 19:02:03.097 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:02:03.099 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:02:03.100 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:02:03.101 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:02:03.101 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:02:03.102 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:02:03.102 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:02:03.103 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:02:03.104 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:02:03.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:02:03.105 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:02:03.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:02:03.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:02:03.137 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:02:03.138 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:02:03.139 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:02:03.140 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:02:03.141 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:02:03.141 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:02:03.142 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:02:03.144 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:02:03.144 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:02:03.145 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:02:03.146 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:02:03.167 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:02:03.167 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:02:03.167 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:02:03.195 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:02:03.576 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:02:03.608 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [828] milliseconds
+06-Feb-2026 19:02:03.657 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:02:03.657 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:02:03.698 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:02:20.529 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:02:20.697 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [16,998] ms
+06-Feb-2026 19:02:20.698 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:02:20.755 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [57] ms
+06-Feb-2026 19:02:20.756 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:02:21.556 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [799] ms
+06-Feb-2026 19:02:21.556 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:02:21.650 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [94] ms
+06-Feb-2026 19:02:21.651 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:02:21.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [67] ms
+06-Feb-2026 19:02:21.718 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:02:21.775 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [56] ms
+06-Feb-2026 19:02:21.781 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:02:21.833 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [18221] milliseconds
+06-Feb-2026 19:03:06.703 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:03:06.707 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:03:06.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:03:06.708 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:03:06.709 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:03:06.709 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:03:06.709 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:03:06.710 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:03:06.710 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:03:06.710 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:03:06.710 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:03:06.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:03:06.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:03:06.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:03:06.729 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:03:06.730 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:03:06.730 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:03:06.730 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:03:06.730 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:03:06.731 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:03:06.732 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:03:06.733 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:03:06.733 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:03:06.734 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:03:06.742 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:03:06.742 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:03:06.742 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:03:06.755 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:03:07.121 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:03:07.151 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [673] milliseconds
+06-Feb-2026 19:03:07.192 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:03:07.193 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:03:07.211 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:03:09.650 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:03:09.727 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [2,516] ms
+06-Feb-2026 19:03:09.728 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:03:09.756 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [28] ms
+06-Feb-2026 19:03:09.757 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:03:10.098 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [341] ms
+06-Feb-2026 19:03:10.099 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:03:10.143 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [44] ms
+06-Feb-2026 19:03:10.144 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:03:10.183 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [39] ms
+06-Feb-2026 19:03:10.184 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:03:10.209 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [25] ms
+06-Feb-2026 19:03:10.214 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:03:10.248 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3094] milliseconds
+06-Feb-2026 19:10:44.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:10:44.567 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:10:44.568 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:10:44.568 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:10:44.568 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:10:44.569 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:10:44.569 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:10:44.570 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:10:44.570 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:10:44.570 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:10:44.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:10:44.593 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:10:44.595 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:10:44.595 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:10:44.595 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:10:44.595 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:10:44.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:10:44.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:10:44.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:10:44.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:10:44.596 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:10:44.598 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:10:44.598 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:10:44.598 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:10:44.610 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:10:44.610 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:10:44.610 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:10:44.633 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:10:44.975 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:10:45.006 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [783] milliseconds
+06-Feb-2026 19:10:45.049 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:10:45.049 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:10:45.093 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:11:01.790 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:11:02.003 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [16,903] ms
+06-Feb-2026 19:11:02.010 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:11:02.083 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [73] ms
+06-Feb-2026 19:11:02.083 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:11:02.868 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [785] ms
+06-Feb-2026 19:11:02.869 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:11:02.977 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [108] ms
+06-Feb-2026 19:11:02.979 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:11:03.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [94] ms
+06-Feb-2026 19:11:03.073 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:11:03.126 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [53] ms
+06-Feb-2026 19:11:03.143 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:11:03.237 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [18228] milliseconds
+06-Feb-2026 19:24:00.222 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:24:00.226 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:24:00.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:24:00.227 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:24:00.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:24:00.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:24:00.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:24:00.230 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:24:00.230 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:24:00.232 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:24:00.233 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:24:00.267 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:24:00.267 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:24:00.268 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:24:00.268 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:24:00.269 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:24:00.269 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:24:00.269 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:24:00.269 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:24:00.271 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:24:00.271 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:24:00.271 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:24:00.271 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:24:00.271 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:24:00.284 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:24:00.284 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:24:00.284 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:24:00.309 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:24:00.736 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:24:00.785 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [842] milliseconds
+06-Feb-2026 19:24:00.859 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:24:00.860 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:24:00.914 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:24:17.406 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:24:17.567 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [16,651] ms
+06-Feb-2026 19:24:17.568 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:24:17.666 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [98] ms
+06-Feb-2026 19:24:17.667 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:24:18.438 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [771] ms
+06-Feb-2026 19:24:18.440 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:24:18.530 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [90] ms
+06-Feb-2026 19:24:18.532 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:24:18.610 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [79] ms
+06-Feb-2026 19:24:18.613 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:24:18.665 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [52] ms
+06-Feb-2026 19:24:18.672 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:24:18.731 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [17940] milliseconds
+06-Feb-2026 19:31:50.987 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:31:50.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:31:50.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:31:50.990 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:31:50.991 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:31:50.991 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:31:50.992 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:31:50.992 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:31:50.993 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:31:50.993 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:31:50.993 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:31:51.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:31:51.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:31:51.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:31:51.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:31:51.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:31:51.023 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:31:51.023 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:31:51.036 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:31:51.037 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:31:51.037 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:31:51.064 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:31:51.597 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:31:51.676 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1007] milliseconds
+06-Feb-2026 19:31:51.764 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:31:51.765 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:31:51.824 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:32:09.598 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:32:09.796 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [17,969] ms
+06-Feb-2026 19:32:09.798 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:32:09.865 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [68] ms
+06-Feb-2026 19:32:09.866 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:32:10.747 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [881] ms
+06-Feb-2026 19:32:10.748 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:32:10.839 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [90] ms
+06-Feb-2026 19:32:10.840 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:32:10.937 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [97] ms
+06-Feb-2026 19:32:10.939 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:32:10.994 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [54] ms
+06-Feb-2026 19:32:11.001 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:32:11.057 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [19376] milliseconds
+06-Feb-2026 19:40:45.744 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:40:45.749 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:40:45.749 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:40:45.750 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:40:45.750 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:40:45.751 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:40:45.751 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:40:45.751 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:40:45.752 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:40:45.752 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:40:45.753 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:40:45.776 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:40:45.776 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:40:45.777 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:40:45.777 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:40:45.778 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:40:45.778 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:40:45.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:40:45.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:40:45.779 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:40:45.780 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:40:45.781 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:40:45.781 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:40:45.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:40:45.793 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:40:45.795 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:40:45.795 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:40:45.819 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:40:46.198 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:40:46.230 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [831] milliseconds
+06-Feb-2026 19:40:46.282 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:40:46.282 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:40:46.327 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:41:02.857 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:41:03.024 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [16,694] ms
+06-Feb-2026 19:41:03.027 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:41:03.081 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [53] ms
+06-Feb-2026 19:41:03.081 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:41:03.815 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [733] ms
+06-Feb-2026 19:41:03.816 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:41:03.892 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [76] ms
+06-Feb-2026 19:41:03.893 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:41:03.963 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [70] ms
+06-Feb-2026 19:41:03.965 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:41:04.011 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [46] ms
+06-Feb-2026 19:41:04.018 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:41:04.068 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [17836] milliseconds
+06-Feb-2026 19:55:58.431 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 19:55:58.434 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 19:55:58.435 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 19:55:58.435 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 19:55:58.435 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 19:55:58.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 19:55:58.436 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 19:55:58.437 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 19:55:58.437 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 19:55:58.437 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:55:58.438 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:55:58.462 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 19:55:58.463 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 19:55:58.463 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 19:55:58.464 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 19:55:58.465 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 19:55:58.465 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 19:55:58.466 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 19:55:58.466 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 19:55:58.466 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 19:55:58.467 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 19:55:58.467 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:55:58.467 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 19:55:58.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 19:55:58.480 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 19:55:58.480 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 19:55:58.481 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 19:55:58.518 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 19:55:58.942 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:55:58.975 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [810] milliseconds
+06-Feb-2026 19:55:59.041 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 19:55:59.042 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 19:55:59.090 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 19:56:16.325 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 19:56:16.519 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [17,426] ms
+06-Feb-2026 19:56:16.523 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 19:56:16.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [56] ms
+06-Feb-2026 19:56:16.580 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 19:56:17.400 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [819] ms
+06-Feb-2026 19:56:17.400 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 19:56:17.493 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [92] ms
+06-Feb-2026 19:56:17.493 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 19:56:17.587 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [94] ms
+06-Feb-2026 19:56:17.588 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 19:56:17.630 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [42] ms
+06-Feb-2026 19:56:17.635 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 19:56:17.686 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [18708] milliseconds
+06-Feb-2026 20:41:59.502 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 20:41:59.505 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 20:41:59.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 20:41:59.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 20:41:59.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 20:41:59.506 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 20:41:59.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 20:41:59.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 20:41:59.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 20:41:59.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 20:41:59.507 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 20:41:59.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 20:41:59.528 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 20:41:59.529 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 20:41:59.529 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 20:41:59.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 20:41:59.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 20:41:59.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 20:41:59.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 20:41:59.530 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 20:41:59.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 20:41:59.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 20:41:59.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 20:41:59.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 20:41:59.544 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 20:41:59.544 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 20:41:59.544 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 20:41:59.563 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 20:41:59.930 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 20:41:59.960 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [727] milliseconds
+06-Feb-2026 20:42:00.011 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 20:42:00.012 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 20:42:00.068 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 20:42:03.063 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 20:42:03.152 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [3,083] ms
+06-Feb-2026 20:42:03.152 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 20:42:03.180 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [28] ms
+06-Feb-2026 20:42:03.181 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 20:42:03.531 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [350] ms
+06-Feb-2026 20:42:03.531 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 20:42:03.578 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [47] ms
+06-Feb-2026 20:42:03.579 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 20:42:03.614 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [35] ms
+06-Feb-2026 20:42:03.615 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 20:42:03.641 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [26] ms
+06-Feb-2026 20:42:03.645 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 20:42:03.679 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3715] milliseconds
+06-Feb-2026 21:00:55.335 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 21:00:55.337 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 21:00:55.339 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 21:00:55.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 21:00:55.340 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 21:00:55.341 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 21:00:55.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 21:00:55.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 21:00:55.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 21:00:55.343 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:00:55.343 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:00:55.362 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 21:00:55.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 21:00:55.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 21:00:55.363 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 21:00:55.364 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 21:00:55.364 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 21:00:55.364 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 21:00:55.365 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 21:00:55.365 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 21:00:55.365 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 21:00:55.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:00:55.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:00:55.366 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 21:00:55.379 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 21:00:55.379 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 21:00:55.379 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 21:00:55.400 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 21:00:55.836 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:00:55.863 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [845] milliseconds
+06-Feb-2026 21:00:55.925 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 21:00:55.926 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 21:00:55.947 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 21:00:58.965 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 21:00:59.051 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [3,102] ms
+06-Feb-2026 21:00:59.052 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 21:00:59.088 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [36] ms
+06-Feb-2026 21:00:59.089 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 21:00:59.418 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [329] ms
+06-Feb-2026 21:00:59.418 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 21:00:59.468 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [50] ms
+06-Feb-2026 21:00:59.468 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 21:00:59.509 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [41] ms
+06-Feb-2026 21:00:59.510 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 21:00:59.538 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [28] ms
+06-Feb-2026 21:00:59.543 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:00:59.581 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3713] milliseconds
+06-Feb-2026 21:09:04.012 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 21:09:04.017 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 21:09:04.017 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 21:09:04.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 21:09:04.018 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 21:09:04.019 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 21:09:04.019 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 21:09:04.020 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 21:09:04.021 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 21:09:04.021 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:09:04.022 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:09:04.041 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 21:09:04.042 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 21:09:04.042 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 21:09:04.042 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 21:09:04.043 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 21:09:04.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 21:09:04.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 21:09:04.045 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 21:09:04.046 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 21:09:04.046 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 21:09:04.046 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:09:04.046 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:09:04.046 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 21:09:04.059 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 21:09:04.059 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 21:09:04.059 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 21:09:04.088 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 21:09:04.481 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:09:04.516 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [767] milliseconds
+06-Feb-2026 21:09:04.567 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 21:09:04.567 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 21:09:04.588 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 21:09:07.635 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 21:09:07.724 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [3,135] ms
+06-Feb-2026 21:09:07.725 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 21:09:07.763 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [38] ms
+06-Feb-2026 21:09:07.764 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 21:09:08.108 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [344] ms
+06-Feb-2026 21:09:08.109 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 21:09:08.161 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [52] ms
+06-Feb-2026 21:09:08.162 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 21:09:08.210 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [48] ms
+06-Feb-2026 21:09:08.211 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 21:09:08.236 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [26] ms
+06-Feb-2026 21:09:08.242 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:09:08.288 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3768] milliseconds
+06-Feb-2026 21:16:19.125 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 21:16:19.131 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 21:16:19.132 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 21:16:19.132 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 21:16:19.132 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 21:16:19.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 21:16:19.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 21:16:19.133 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 21:16:19.134 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 21:16:19.134 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:16:19.134 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:16:19.176 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 21:16:19.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 21:16:19.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 21:16:19.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 21:16:19.178 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 21:16:19.178 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 21:16:19.179 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 21:16:19.179 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 21:16:19.179 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 21:16:19.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 21:16:19.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:16:19.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:16:19.180 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 21:16:19.193 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 21:16:19.195 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 21:16:19.196 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 21:16:19.236 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 21:16:19.771 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:16:19.819 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [973] milliseconds
+06-Feb-2026 21:16:19.892 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 21:16:19.892 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 21:16:19.923 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 21:16:23.858 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 21:16:24.027 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [4,100] ms
+06-Feb-2026 21:16:24.030 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 21:16:24.089 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [58] ms
+06-Feb-2026 21:16:24.089 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 21:16:24.756 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [667] ms
+06-Feb-2026 21:16:24.757 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 21:16:24.834 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [77] ms
+06-Feb-2026 21:16:24.835 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 21:16:24.897 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [61] ms
+06-Feb-2026 21:16:24.897 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 21:16:24.933 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [36] ms
+06-Feb-2026 21:16:24.939 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:16:24.999 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [5176] milliseconds
+06-Feb-2026 21:20:51.544 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/9.0.70
+06-Feb-2026 21:20:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Dec 1 2022 14:05:47 UTC
+06-Feb-2026 21:20:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.70.0
+06-Feb-2026 21:20:51.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+06-Feb-2026 21:20:51.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+06-Feb-2026 21:20:51.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+06-Feb-2026 21:20:51.551 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-25
+06-Feb-2026 21:20:51.551 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           25.0.1+8-LTS-27
+06-Feb-2026 21:20:51.551 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+06-Feb-2026 21:20:51.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:20:51.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:20:51.573 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+06-Feb-2026 21:20:51.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+06-Feb-2026 21:20:51.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+06-Feb-2026 21:20:51.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+06-Feb-2026 21:20:51.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+06-Feb-2026 21:20:51.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\conf\logging.properties
+06-Feb-2026 21:20:51.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+06-Feb-2026 21:20:51.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+06-Feb-2026 21:20:51.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+06-Feb-2026 21:20:51.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dignore.endorsed.dirs=
+06-Feb-2026 21:20:51.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:20:51.577 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70
+06-Feb-2026 21:20:51.578 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=g:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\temp
+06-Feb-2026 21:20:51.593 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.35] using APR version [1.7.0].
+06-Feb-2026 21:20:51.593 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+06-Feb-2026 21:20:51.594 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+06-Feb-2026 21:20:51.621 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 1.1.1q  5 Jul 2022]
+06-Feb-2026 21:20:52.015 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:20:52.056 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [760] milliseconds
+06-Feb-2026 21:20:52.116 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+06-Feb-2026 21:20:52.116 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.70]
+06-Feb-2026 21:20:52.138 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war]
+06-Feb-2026 21:20:55.307 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+06-Feb-2026 21:20:55.384 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\fooddelivery_modern.war] has finished in [3,244] ms
+06-Feb-2026 21:20:55.385 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs]
+06-Feb-2026 21:20:55.414 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\docs] has finished in [29] ms
+06-Feb-2026 21:20:55.415 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples]
+06-Feb-2026 21:20:55.744 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\examples] has finished in [329] ms
+06-Feb-2026 21:20:55.746 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager]
+06-Feb-2026 21:20:55.799 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\host-manager] has finished in [52] ms
+06-Feb-2026 21:20:55.799 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager]
+06-Feb-2026 21:20:55.838 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\manager] has finished in [39] ms
+06-Feb-2026 21:20:55.839 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT]
+06-Feb-2026 21:20:55.864 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [G:\JDS\FoodDelivery_Project\fooddelivery_modern\apache-tomcat-9.0.70\webapps\ROOT] has finished in [25] ms
+06-Feb-2026 21:20:55.869 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+06-Feb-2026 21:20:55.905 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3846] milliseconds
